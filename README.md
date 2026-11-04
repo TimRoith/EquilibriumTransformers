@@ -2,7 +2,7 @@
 
 Code for the experiments on minimisers of the interaction energy
 
-$$\mathcal{E}_D(\mu) = \iint e^{x \cdot D y}\, \mathrm{d}\mu(x) \mathrm{d}\mu(y)$$
+$$\mathcal{E}_D(\mu) = \iint e^{x \cdot D y} \mathrm{d}\mu(x) \mathrm{d}\mu(y)$$
 
 on the sphere, for a symmetric positive definite matrix $D$. The minimiser is the law of $D^{-1} X_\tau$ conditioned on $\tau < \zeta$. Here $X = \sqrt{2} B$, $\tau$ is the exit time of $X$ from the ellipsoid $D\,\mathbb{B}$, and $\zeta \sim \mathrm{Exp}(1)$.
 
