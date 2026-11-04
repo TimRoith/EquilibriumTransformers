@@ -31,9 +31,8 @@ python mathieu.py
 
 **Mathieu series.** Density of the minimiser with respect to $\mathrm{d}\eta$ at $x = (\cos\eta, \sin\eta)$, for $D = \mathrm{diag}(1, \lambda_2)$, and its energy compared to PGD with $N = 1000$ particles.
 
-![Mathieu densities](results/mathieu.png)
-
-![Mathieu energies](results/mathieu_energy.png)
+|--|--|
+| ![Mathieu densities](results/mathieu.png) | ![Mathieu energies](results/mathieu_energy.png) |
 
 ## AI usage
 
