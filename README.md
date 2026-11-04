@@ -37,4 +37,4 @@ python mathieu.py
 
 ## AI usage
 
-Generative AI models were used for assistance with the code within thios repository. 
+Generative AI models were used for assistance with the code within this repository. 
